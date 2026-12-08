@@ -593,3 +593,22 @@ nav a:hover {
         padding: 22px;
     }
 }
+/* Gambar pada halaman Profil */
+.profile-hero-image {
+    display: block;
+    width: 80%;
+    max-width: 850px;
+    height: 320px;
+    object-fit: cover;
+    object-position: center;
+    margin: 25px auto;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 700px) {
+    .profile-hero-image {
+        width: 92%;
+        height: 220px;
+    }
+}
