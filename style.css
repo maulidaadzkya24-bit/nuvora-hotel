@@ -653,3 +653,50 @@ nav a:hover {
         padding: 22px;
     }
 }
+
+/* Ajakan Reservasi di Beranda */
+.booking-cta {
+    padding: 65px 8%;
+    text-align: center;
+    background: #142b46;
+    color: #ffffff;
+}
+
+.booking-cta h2 {
+    margin-bottom: 15px;
+    font-size: 28px;
+}
+
+.booking-cta p {
+    max-width: 650px;
+    margin: 0 auto 25px;
+    line-height: 1.7;
+    color: #e0e6ed;
+}
+
+.booking-cta .btn {
+    display: inline-block;
+    background: #ffffff;
+    color: #142b46;
+    padding: 12px 28px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.booking-cta .btn:hover {
+    background: #dce5ef;
+    transform: translateY(-2px);
+}
+
+/* Tampilan Responsif */
+@media (max-width: 700px) {
+    .booking-cta {
+        padding: 45px 6%;
+    }
+
+    .booking-cta h2 {
+        font-size: 23px;
+    }
+}
